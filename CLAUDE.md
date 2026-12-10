@@ -4,7 +4,7 @@
 
 - 결과는 한국어로 작성합니다.
 - 스킬은 `skills` 아래에 둡니다. `.claude/skills`는 `skills`를 가리키는 심볼릭 링크입니다.
-- 심볼릭 링크가 없다면 다음 명령어를 실행합니다 : ln -sfn ../skills .claude/skills
+- 심볼릭 링크가 없다면 다음 명령어를 실행합니다 : mkdir -p .claude && ln -sfn ../skills .claude/skills
 - 파일을 만들거나 고칠 때는 이 폴더 안에서만 작업합니다.
 - 확인 없이 파일을 삭제하지 않습니다.
 - 비밀번호, 토큰, 개인 식별 정보는 파일에 쓰지 않습니다.
